@@ -1,156 +1,199 @@
 
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aurora Medical Platform</title>
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f3f7fb;
-  color: #203047;
-  line-height: 1.9;
-}
-
-header {
-  background: #123b62;
-  color: white;
-  padding: 28px 20px;
-  text-align: center;
-}
-
-header h1 {
-  margin: 0;
-  font-size: 30px;
-}
-
-nav {
-  background: white;
-  padding: 15px;
-  text-align: center;
-}
-
-nav a {
-  color: #1769aa;
-  text-decoration: none;
-  margin: 10px;
-}
-
-.hero {
-  background: #dceefa;
-  padding: 45px 20px;
-  text-align: center;
-}
-
-.hero h2 {
-  color: #123b62;
-  font-size: 27px;
-}
-
-main {
-  max-width: 950px;
-  margin: 30px auto;
-  padding: 15px;
-}
-
-.card {
-  background: white;
-  padding: 24px;
-  margin-bottom: 20px;
-  border-radius: 15px;
-  box-shadow: 0 3px 12px #0000000c;
-}
-
-.card h3 {
-  color: #1769aa;
-}
-
-footer {
-  background: #123b62;
-  color: white;
-  text-align: center;
-  padding: 20px;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurora Medical Platform — Explore evidence-based medical knowledge and scientific research.">
+  <title>Aurora Medical Platform | Medical Research</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header>
-  <h1>AURORA MEDICAL</h1>
-  <p>مرکز دانش و آگاهی پزشکی</p>
+<header class="navbar">
+  <a href="#" class="logo">
+    <span class="logo-icon">A</span>
+    <span>AURORA<span class="logo-light"> MEDICAL</span></span>
+  </a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#research">Research</a>
+    <a href="#topics">Medical Topics</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <a href="#assistant" class="nav-button">AI Assistant ↗</a>
 </header>
-
-<nav>
-  <a href="#about">درباره ما</a>
-  <a href="#diseases">دانشنامه بیماری‌ها</a>
-  <a href="#research">پژوهش پزشکی</a>
-</nav>
-
-<section class="hero">
-  <h2>به Aurora Medical خوش آمدید</h2>
-  <p>
-    دانش پزشکی، آگاهی بیشتر، زندگی سالم‌تر
-  </p>
-</section>
 
 <main>
 
-<section class="card" id="about">
-  <h2>درباره Aurora</h2>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">
+      <span class="status-dot"></span>
+      SCIENCE · RESEARCH · KNOWLEDGE
+    </div>
+
+    <h1>
+      Advancing Medical<br>
+      Knowledge Through<br>
+      <span>Science & Innovation.</span>
+    </h1>
+
+    <p>
+      Explore medical research, discover scientific evidence,
+      and understand the science behind human health.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#research" class="primary-button">Explore Research →</a>
+      <a href="#about" class="secondary-button">Discover Aurora</a>
+    </div>
+
+    <div class="hero-note">
+      <span>✦</span> Built on scientific literature and evidence-based knowledge.
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="visual-card">
+      <div class="visual-top">
+        <span>MEDICAL KNOWLEDGE</span>
+        <span class="visual-symbol">✳</span>
+      </div>
+      <div class="orbit">
+        <div class="orbit-ring"></div>
+        <div class="orbit-center">A</div>
+        <span class="orbit-point point-one">+</span>
+        <span class="orbit-point point-two">✦</span>
+        <span class="orbit-point point-three">✧</span>
+      </div>
+      <div class="visual-bottom">
+        <strong>Research with purpose.</strong>
+        <span>Understanding through evidence.</span>
+      </div>
+    </div>
+    <div class="floating-label">✦ Scientific Discovery</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><strong>Evidence</strong><span>Research-driven content</span></div>
+  <div><strong>Knowledge</strong><span>Medical education</span></div>
+  <div><strong>Innovation</strong><span>AI-assisted exploration</span></div>
+</section>
+
+<section class="section" id="research">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">DISCOVER & LEARN</span>
+      <h2>Explore Medical Research</h2>
+      <p>Discover scientific publications and research across medicine.</p>
+    </div>
+    <span class="section-number">01 / RESEARCH</span>
+  </div>
+
+  <div class="research-grid">
+    <article class="research-card">
+      <div class="card-icon">🧬</div>
+      <span class="card-category">BIOMEDICAL SCIENCE</span>
+      <h3>Genetics & Molecular Biology</h3>
+      <p>Explore genes, molecular mechanisms and the biological foundations of human health.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=genetics" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+    </article>
+
+    <article class="research-card">
+      <div class="card-icon">🧠</div>
+      <span class="card-category">NEUROSCIENCE</span>
+      <h3>Brain & Neuroscience</h3>
+      <p>Discover research about the nervous system, brain function and cognition.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=neuroscience" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+    </article>
+
+    <article class="research-card">
+      <div class="card-icon">🫀</div>
+      <span class="card-category">CARDIOVASCULAR SCIENCE</span>
+      <h3>Heart & Circulation</h3>
+      <p>Learn about cardiovascular biology, heart health and medical discoveries.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=cardiovascular" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+    </article>
+  </div>
+</section>
+
+<section class="topics-section" id="topics">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">KNOWLEDGE AREAS</span>
+      <h2>Medical Topics</h2>
+      <p>Explore different fields of medical science.</p>
+    </div>
+    <span class="section-number">02 / TOPICS</span>
+  </div>
+
+  <div class="topics-grid">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=immunology" target="_blank" rel="noopener noreferrer">Immunology <span>↗</span></a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pharmacology" target="_blank" rel="noopener noreferrer">Pharmacology <span>↗</span></a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oncology" target="_blank" rel="noopener noreferrer">Oncology <span>↗</span></a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=microbiology" target="_blank" rel="noopener noreferrer">Microbiology <span>↗</span></a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=physiology" target="_blank" rel="noopener noreferrer">Human Physiology <span>↗</span></a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=public+health" target="_blank" rel="noopener noreferrer">Public Health <span>↗</span></a>
+  </div>
+</section>
+
+<section class="ai-section" id="assistant">
+  <div class="ai-content">
+    <span class="eyebrow">THE FUTURE OF MEDICAL LEARNING</span>
+    <h2>Introducing the<br><span>AI Research Assistant.</span></h2>
+    <p>
+      A future research tool designed to help users understand
+      scientific publications, summarize evidence and explore
+      medical knowledge with clear references.
+    </p>
+    <span class="coming-soon">COMING SOON</span>
+  </div>
+  <div class="ai-visual">
+    <div class="ai-orb">✳</div>
+    <span>AI + SCIENTIFIC EVIDENCE</span>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <span class="eyebrow">ABOUT OUR MISSION</span>
+  <h2>Knowledge should be<br>accessible to everyone.</h2>
   <p>
-    Aurora یک پروژه آموزشی پزشکی است که
-    با هدف افزایش آگاهی عمومی درباره بیماری‌ها،
-    سلامت و پژوهش‌های علمی ایجاد شده است.
+    Aurora Medical Platform is an educational medical research
+    project focused on making scientific knowledge more accessible
+    through reliable publications and responsible technology.
   </p>
 </section>
 
-<section class="card" id="diseases">
-  <h2>دانشنامه بیماری‌ها</h2>
-  <h3>آشنایی با بیماری‌ها</h3>
-  <p>
-    در این بخش اطلاعات آموزشی درباره علائم،
-    عوامل خطر، پیشگیری و روش‌های مراقبت
-    از بیماری‌ها ارائه خواهد شد.
-  </p>
-</section>
-
-<section class="card">
-  <h2>سلامت و پیشگیری</h2>
-  <p>
-    آشنایی با عادت‌های سالم و راهکارهای
-    عمومی مراقبت از سلامت.
-  </p>
-</section>
-
-<section class="card" id="research">
-  <h2>پژوهش‌های پزشکی</h2>
-  <p>
-    معرفی تحقیقات علمی و دستاوردهای
-    جدید دنیای پزشکی.
-  </p>
-</section>
-
-<section class="card">
-  <h2>هوش مصنوعی در پزشکی</h2>
-  <p>
-    آشنایی با کاربردهای هوش مصنوعی
-    در آموزش، پژوهش و تحلیل اطلاعات پزشکی.
-  </p>
+<section class="sources">
+  <span class="eyebrow">TRUSTED KNOWLEDGE</span>
+  <h2>Scientific Sources</h2>
+  <div class="source-links">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
+    <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer">World Health Organization ↗</a>
+    <a href="https://www.cochranelibrary.com/" target="_blank" rel="noopener noreferrer">Cochrane Library ↗</a>
+    <a href="https://www.nature.com/" target="_blank" rel="noopener noreferrer">Nature ↗</a>
+  </div>
 </section>
 
 </main>
 
 <footer>
-  <p>Aurora Medical Platform © 2026</p>
-  <p>Educational Medical Project</p>
+  <a href="#" class="logo">
+    <span class="logo-icon">A</span>
+    <span>AURORA<span class="logo-light"> MEDICAL</span></span>
+  </a>
+  <p>© 2026 Aurora Medical Platform. Educational research project.</p>
+  <p class="disclaimer">
+    Educational information only. Not a substitute for professional medical advice.
+  </p>
 </footer>
 
 </body>
