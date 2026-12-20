@@ -1,9 +1,11 @@
-# Aurora Medical Platform
+# Scientora Medical Platform
 
-Welcome to Aurora Medical Platform.
+Welcome to Scientora!
 
 ## About
+
 A modern medical platform project.
 
 ## Status
+
 Initial development.
