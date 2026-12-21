@@ -197,3 +197,6 @@ footer {
     50% { transform: translateY(-9px); }
   }
 }
+body {
+  background: #ff00ff !important;
+}
