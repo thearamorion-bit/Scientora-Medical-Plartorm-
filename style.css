@@ -1716,3 +1716,75 @@ a:focus-visible {
 }
 
 /* END — SCIENTORA CINEMATIC 2.0 */
+/* =========================================
+   SCIENTORA — RESPONSIVE REFINEMENT
+   Phase 1
+========================================= */
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+}
+
+img,
+svg,
+canvas {
+  max-width: 100%;
+}
+
+.hero,
+.stats,
+.section,
+.topics-section,
+.ai-section,
+.about-section,
+.sources,
+footer {
+  min-width: 0;
+}
+
+.hero-visual {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.science-card {
+  min-width: 0;
+}
+
+@media (max-width: 950px) and (min-width: 651px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 18px 4%;
+  }
+
+  nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .science-floating {
+    right: 0;
+    max-width: 90%;
+  }
+
+  .science-stage {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .hero-visual {
+    padding: 0 2px;
+  }
+
+  .science-card {
+    width: 100%;
+  }
+
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
