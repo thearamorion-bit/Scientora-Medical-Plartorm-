@@ -4,17 +4,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Scientora Medical Platform — Explore evidence-based medical knowledge and scientific research.">
+
+  <meta name="theme-color" content="#071629">
+
   <title>Scientora Medical Platform | Medical Research</title>
+
   <link rel="stylesheet" href="style.css">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header class="navbar">
+
   <a href="#" class="logo">
     <span class="logo-icon">S</span>
     <span>SCIENTORA<span class="logo-light"> MEDICAL</span></span>
@@ -28,12 +38,18 @@
   </nav>
 
   <a href="#assistant" class="nav-button">AI Assistant ↗</a>
+
 </header>
+
 
 <main>
 
+<!-- HERO SECTION -->
+
 <section class="hero" id="home">
+
   <div class="hero-content">
+
     <div class="eyebrow">
       <span class="status-dot"></span>
       SCIENCE · RESEARCH · KNOWLEDGE
@@ -51,149 +67,543 @@
     </p>
 
     <div class="hero-actions">
-      <a href="#research" class="primary-button">Explore Research →</a>
-      <a href="#about" class="secondary-button">Discover Scientora</a>
+
+      <a href="#research" class="primary-button">
+        Explore Research →
+      </a>
+
+      <a href="#about" class="secondary-button">
+        Discover Scientora
+      </a>
+
     </div>
 
     <div class="hero-note">
-      <span>✦</span> Built on scientific literature and evidence-based knowledge.
+      <span>✦</span>
+      Built on scientific literature and evidence-based knowledge.
     </div>
+
   </div>
+
+
+  <!-- NEW SCIENTIFIC 3D VISUAL -->
 
   <div class="hero-visual">
-    <div class="visual-card">
-      <div class="visual-top">
-        <span>MEDICAL KNOWLEDGE</span>
-        <span class="visual-symbol">✳</span>
+
+    <div class="science-card">
+
+      <div class="science-header">
+        <span>SCIENTORA / NEUROSCIENCE</span>
+        <span class="live-indicator">● LIVE MODEL</span>
       </div>
-      <div class="orbit">
-        <div class="orbit-ring"></div>
-        <div class="orbit-center">S</div>
-        <span class="orbit-point point-one">+</span>
-        <span class="orbit-point point-two">✦</span>
-        <span class="orbit-point point-three">✧</span>
+
+
+      <div class="science-stage">
+
+        <!-- ORBITAL RINGS -->
+
+        <div class="energy-ring ring-one"></div>
+        <div class="energy-ring ring-two"></div>
+        <div class="energy-ring ring-three"></div>
+
+
+        <!-- HUMAN BRAIN -->
+
+        <div class="brain-object">
+
+          <svg class="brain-svg"
+               viewBox="0 0 300 260"
+               xmlns="http://www.w3.org/2000/svg">
+
+            <defs>
+
+              <linearGradient id="brainGradient"
+                x1="0%" y1="0%" x2="100%" y2="100%">
+
+                <stop offset="0%" stop-color="#c5ffff"/>
+                <stop offset="45%" stop-color="#54b9dc"/>
+                <stop offset="100%" stop-color="#22558a"/>
+
+              </linearGradient>
+
+              <filter id="brainGlow">
+
+                <feGaussianBlur stdDeviation="5" result="blur"/>
+
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+
+              </filter>
+
+            </defs>
+
+
+            <path
+              d="M149 39
+              C130 12 96 24 88 47
+              C56 35 33 65 43 94
+              C15 113 28 151 49 164
+              C37 197 65 218 91 208
+              C105 239 138 234 150 215
+              C164 238 197 233 209 208
+              C239 218 263 190 248 163
+              C278 140 266 107 248 94
+              C260 63 232 37 210 47
+              C195 22 169 19 149 39Z"
+
+              fill="url(#brainGradient)"
+              fill-opacity=".22"
+              stroke="url(#brainGradient)"
+              stroke-width="3"
+              filter="url(#brainGlow)"
+            />
+
+
+            <g
+              fill="none"
+              stroke="#a9fff5"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+
+              <path d="M149 40 C128 60 163 75 132 94
+                C105 110 133 129 111 149
+                C91 169 123 188 104 207"/>
+
+              <path d="M149 40 C169 59 136 77 165 94
+                C193 112 162 130 187 150
+                C207 170 176 189 196 207"/>
+
+              <path d="M89 51 C105 68 80 82 100 99"/>
+
+              <path d="M48 105 C72 103 77 124 59 139"/>
+
+              <path d="M70 177 C90 164 101 183 91 198"/>
+
+              <path d="M210 51 C194 68 219 82 199 99"/>
+
+              <path d="M250 105 C226 103 221 124 239 139"/>
+
+              <path d="M228 177 C208 164 197 183 207 198"/>
+
+            </g>
+
+
+            <path
+              d="M150 40 L150 216"
+              stroke="#e0ffff"
+              stroke-width="1"
+              opacity=".4"
+              stroke-dasharray="4 6"
+            />
+
+          </svg>
+
+        </div>
+
+
+        <!-- DNA STRUCTURE -->
+
+        <div class="dna-object">
+
+          <svg viewBox="0 0 100 250"
+               xmlns="http://www.w3.org/2000/svg">
+
+            <defs>
+
+              <linearGradient id="dnaGradient">
+
+                <stop offset="0%" stop-color="#70ded4"/>
+                <stop offset="100%" stop-color="#3989d9"/>
+
+              </linearGradient>
+
+            </defs>
+
+
+            <g
+              fill="none"
+              stroke="url(#dnaGradient)"
+              stroke-width="3"
+              stroke-linecap="round"
+            >
+
+              <path d="M20 5 C90 35 10 70 80 100
+                C10 135 90 170 20 205
+                C10 220 30 235 80 245"/>
+
+              <path d="M80 5 C10 35 90 70 20 100
+                C90 135 10 170 80 205
+                C90 220 70 235 20 245"/>
+
+            </g>
+
+
+            <g stroke="#c7ffff" stroke-width="1.5" opacity=".8">
+
+              <path d="M24 13 L76 13"/>
+              <path d="M35 39 L65 39"/>
+              <path d="M25 67 L75 67"/>
+              <path d="M34 94 L66 94"/>
+              <path d="M26 122 L74 122"/>
+              <path d="M35 149 L65 149"/>
+              <path d="M25 177 L75 177"/>
+              <path d="M34 204 L66 204"/>
+              <path d="M25 232 L75 232"/>
+
+            </g>
+
+          </svg>
+
+        </div>
+
+
+        <!-- FLOATING PARTICLES -->
+
+        <span class="science-particle particle-a"></span>
+        <span class="science-particle particle-b"></span>
+        <span class="science-particle particle-c"></span>
+        <span class="science-particle particle-d"></span>
+
+
+        <!-- SCIENTIFIC LABELS -->
+
+        <div class="science-label label-top">
+          NEURAL NETWORK
+        </div>
+
+        <div class="science-label label-bottom">
+          DNA STRUCTURE
+        </div>
+
       </div>
-      <div class="visual-bottom">
-        <strong>Research with purpose.</strong>
-        <span>Understanding through evidence.</span>
+
+
+      <!-- SCIENTIFIC CARD FOOTER -->
+
+      <div class="science-footer">
+
+        <div>
+          <strong>THE HUMAN BRAIN</strong>
+          <span>Exploring the complexity of life</span>
+        </div>
+
+        <div class="science-index">
+          01 / 04
+        </div>
+
       </div>
+
     </div>
-    <div class="floating-label">✦ Scientific Discovery</div>
+
+
+    <!-- FLOATING LABEL -->
+
+    <div class="science-floating">
+
+      <span class="floating-dot"></span>
+
+      NEUROSCIENCE · GENETICS
+
+    </div>
+
   </div>
+
 </section>
+
+
+<!-- STATISTICS -->
 
 <section class="stats">
-  <div><strong>Evidence</strong><span>Research-driven content</span></div>
-  <div><strong>Knowledge</strong><span>Medical education</span></div>
-  <div><strong>Innovation</strong><span>AI-assisted exploration</span></div>
+
+  <div>
+    <strong>Evidence</strong>
+    <span>Research-driven content</span>
+  </div>
+
+  <div>
+    <strong>Knowledge</strong>
+    <span>Medical education</span>
+  </div>
+
+  <div>
+    <strong>Innovation</strong>
+    <span>AI-assisted exploration</span>
+  </div>
+
 </section>
+
+
+<!-- RESEARCH -->
 
 <section class="section" id="research">
+
   <div class="section-heading">
+
     <div>
+
       <span class="eyebrow">DISCOVER & LEARN</span>
+
       <h2>Explore Medical Research</h2>
-      <p>Discover scientific publications and research across medicine.</p>
+
+      <p>
+        Discover scientific publications and research across medicine.
+      </p>
+
     </div>
+
     <span class="section-number">01 / RESEARCH</span>
+
   </div>
+
 
   <div class="research-grid">
+
+
     <article class="research-card">
+
       <div class="card-icon">🧬</div>
+
       <span class="card-category">BIOMEDICAL SCIENCE</span>
+
       <h3>Genetics & Molecular Biology</h3>
-      <p>Explore genes, molecular mechanisms and the biological foundations of human health.</p>
-      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=genetics" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+
+      <p>
+        Explore genes, molecular mechanisms and the biological
+        foundations of human health.
+      </p>
+
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=genetics"
+         target="_blank" rel="noopener noreferrer">
+        Explore literature ↗
+      </a>
+
     </article>
 
+
     <article class="research-card">
+
       <div class="card-icon">🧠</div>
+
       <span class="card-category">NEUROSCIENCE</span>
+
       <h3>Brain & Neuroscience</h3>
-      <p>Discover research about the nervous system, brain function and cognition.</p>
-      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=neuroscience" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+
+      <p>
+        Discover research about the nervous system,
+        brain function and cognition.
+      </p>
+
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=neuroscience"
+         target="_blank" rel="noopener noreferrer">
+        Explore literature ↗
+      </a>
+
     </article>
 
+
     <article class="research-card">
+
       <div class="card-icon">🫀</div>
+
       <span class="card-category">CARDIOVASCULAR SCIENCE</span>
+
       <h3>Heart & Circulation</h3>
-      <p>Learn about cardiovascular biology, heart health and medical discoveries.</p>
-      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=cardiovascular" target="_blank" rel="noopener noreferrer">Explore literature ↗</a>
+
+      <p>
+        Learn about cardiovascular biology,
+        heart health and medical discoveries.
+      </p>
+
+      <a href="https://pubmed.ncbi.nlm.nih.gov/?term=cardiovascular"
+         target="_blank" rel="noopener noreferrer">
+        Explore literature ↗
+      </a>
+
     </article>
+
   </div>
+
 </section>
+
+
+<!-- MEDICAL TOPICS -->
 
 <section class="topics-section" id="topics">
+
   <div class="section-heading">
+
     <div>
+
       <span class="eyebrow">KNOWLEDGE AREAS</span>
+
       <h2>Medical Topics</h2>
+
       <p>Explore different fields of medical science.</p>
+
     </div>
+
     <span class="section-number">02 / TOPICS</span>
+
   </div>
+
 
   <div class="topics-grid">
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=immunology" target="_blank" rel="noopener noreferrer">Immunology <span>↗</span></a>
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pharmacology" target="_blank" rel="noopener noreferrer">Pharmacology <span>↗</span></a>
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oncology" target="_blank" rel="noopener noreferrer">Oncology <span>↗</span></a>
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=microbiology" target="_blank" rel="noopener noreferrer">Microbiology <span>↗</span></a>
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=physiology" target="_blank" rel="noopener noreferrer">Human Physiology <span>↗</span></a>
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=public+health" target="_blank" rel="noopener noreferrer">Public Health <span>↗</span></a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=immunology"
+       target="_blank" rel="noopener noreferrer">
+      Immunology <span>↗</span>
+    </a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pharmacology"
+       target="_blank" rel="noopener noreferrer">
+      Pharmacology <span>↗</span>
+    </a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=oncology"
+       target="_blank" rel="noopener noreferrer">
+      Oncology <span>↗</span>
+    </a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=microbiology"
+       target="_blank" rel="noopener noreferrer">
+      Microbiology <span>↗</span>
+    </a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=physiology"
+       target="_blank" rel="noopener noreferrer">
+      Human Physiology <span>↗</span>
+    </a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=public+health"
+       target="_blank" rel="noopener noreferrer">
+      Public Health <span>↗</span>
+    </a>
+
   </div>
+
 </section>
 
+
+<!-- AI ASSISTANT -->
+
 <section class="ai-section" id="assistant">
+
   <div class="ai-content">
-    <span class="eyebrow">THE FUTURE OF MEDICAL LEARNING</span>
-    <h2>Introducing the<br><span>AI Research Assistant.</span></h2>
+
+    <span class="eyebrow">
+      THE FUTURE OF MEDICAL LEARNING
+    </span>
+
+    <h2>
+      Introducing the<br>
+      <span>AI Research Assistant.</span>
+    </h2>
+
     <p>
       A future research tool designed to help users understand
       scientific publications, summarize evidence and explore
       medical knowledge with clear references.
     </p>
+
     <span class="coming-soon">COMING SOON</span>
+
   </div>
+
+
   <div class="ai-visual">
+
     <div class="ai-orb">✳</div>
+
     <span>AI + SCIENTIFIC EVIDENCE</span>
+
   </div>
+
 </section>
 
+
+<!-- ABOUT -->
+
 <section class="about-section" id="about">
+
   <span class="eyebrow">ABOUT OUR MISSION</span>
-  <h2>Knowledge should be<br>accessible to everyone.</h2>
+
+  <h2>
+    Knowledge should be<br>
+    accessible to everyone.
+  </h2>
+
   <p>
     Scientora Medical Platform is an educational medical research
     project focused on making scientific knowledge more accessible
     through reliable publications and responsible technology.
   </p>
+
 </section>
 
+
+<!-- SCIENTIFIC SOURCES -->
+
 <section class="sources">
+
   <span class="eyebrow">TRUSTED KNOWLEDGE</span>
+
   <h2>Scientific Sources</h2>
+
   <div class="source-links">
-    <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed ↗</a>
-    <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer">World Health Organization ↗</a>
-    <a href="https://www.cochranelibrary.com/" target="_blank" rel="noopener noreferrer">Cochrane Library ↗</a>
-    <a href="https://www.nature.com/" target="_blank" rel="noopener noreferrer">Nature ↗</a>
+
+    <a href="https://pubmed.ncbi.nlm.nih.gov/"
+       target="_blank" rel="noopener noreferrer">
+      PubMed ↗
+    </a>
+
+    <a href="https://www.who.int/"
+       target="_blank" rel="noopener noreferrer">
+      World Health Organization ↗
+    </a>
+
+    <a href="https://www.cochranelibrary.com/"
+       target="_blank" rel="noopener noreferrer">
+      Cochrane Library ↗
+    </a>
+
+    <a href="https://www.nature.com/"
+       target="_blank" rel="noopener noreferrer">
+      Nature ↗
+    </a>
+
   </div>
+
 </section>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
+
   <a href="#" class="logo">
+
     <span class="logo-icon">S</span>
-    <span>SCIENTORA<span class="logo-light"> MEDICAL</span></span>
+
+    <span>
+      SCIENTORA<span class="logo-light"> MEDICAL</span>
+    </span>
+
   </a>
-  <p>© 2026 Scientora Medical Platform. Educational research project.</p>
-  <p class="disclaimer">
-    Educational information only. Not a substitute for professional medical advice.
+
+  <p>
+    © 2026 Scientora Medical Platform. Educational research project.
   </p>
+
+  <p class="disclaimer">
+    Educational information only.
+    Not a substitute for professional medical advice.
+  </p>
+
 </footer>
 
 </body>
